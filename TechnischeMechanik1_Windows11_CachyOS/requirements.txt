@@ -1,5 +1,0 @@
-customtkinter
-matplotlib
-numpy
-Pillow
-pyinstaller
