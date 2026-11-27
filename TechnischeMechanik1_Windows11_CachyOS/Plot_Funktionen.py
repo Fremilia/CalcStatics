@@ -80,7 +80,7 @@ def Einzelkraefte_Zeichnen(Rges, Winkel_Resultierende, Rx, Ry, Kräfte_X_Liste, 
         Einzelkraft_Plot_X_Anteil = [0, Kräfte_X_Liste[i]]
         Einzelkraft_Plot_Y_Anteil = [0, Kräfte_Y_Liste[i]]
         Daten_Einzelkraft_für_Legende = f"Kraft {i+1} = {round(np.sqrt((Kräfte_X_Liste[i])**2+(Kräfte_Y_Liste[i])**2), 2)}N\nWinkel zur X-Achse = {Winkel_Einzelkräfte[i]}°"
-        axes.plot(Einzelkraft_Plot_X_Anteil,  Einzelkraft_Plot_Y_Anteil, color="blueviolet", linewidth=2, label=Daten_Einzelkraft_für_Legende)
+        axes.plot(Einzelkraft_Plot_X_Anteil,  Einzelkraft_Plot_Y_Anteil, color="blueviolet", linewidth=2)
         Rotation_Text_Einzelkraft = np.degrees(np.arctan2(Kräfte_Y_Liste[i], Kräfte_X_Liste[i]))
         if Kräfte_X_Liste[i] < 0:
             Rotation_Text_Einzelkraft += 180
@@ -95,7 +95,6 @@ def Einzelkraefte_Zeichnen(Rges, Winkel_Resultierende, Rx, Ry, Kräfte_X_Liste, 
     axes.set_xlim(-lim_k, lim_k)
     axes.set_ylim(-lim_k, lim_k)
     axes.set_aspect("equal", adjustable="box")
-    axes.legend(fontsize="small")
     return Figur
 
 def Einzelkraft_Plot(Temp_Liste_Kräfte, Farbe_Hintergrund, Farbe_Vordergrund):

@@ -52,14 +52,6 @@ def Eine_Unbekannte_Lösen(Richtung_Unbekannte, X_Gesamt, Y_Gesamt, Winkel_Unbek
     else:
         return str("Nicht Lösbar")
 
-    #Toleranzschwelle (???)
-
-    tol = 1e-6 * max(1.0, abs(X_Gesamt), abs(Y_Gesamt))
-    if abs(Ergebnis * Unbekannte_X_Anteil + X_Gesamt) > tol:
-        return str("Nicht Lösbar")
-    if abs(Ergebnis * Unbekannte_Y_Anteil + Y_Gesamt) > tol:
-        return str("Nicht Lösbar")
-
 
     return Ergebnis
 
