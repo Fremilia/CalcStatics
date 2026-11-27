@@ -1,0 +1,6 @@
+chmod +x TechnischeMechanik1
+./TechnischeMechanik1
+
+
+on first install:
+sudo pacman -S tk
